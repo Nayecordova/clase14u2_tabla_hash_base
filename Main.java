@@ -12,8 +12,20 @@ public class Main {
         System.out.println("Buscar EST-999: " + directorio.buscar("EST-999"));
         System.out.println("Eliminar EST-101: " + directorio.eliminar("EST-101"));
 
-        // TODO 5: Insertar 3 claves propias (por ejemplo matriculas o codigos de producto),
+        // TODO 5: Insertar 3 claves propias (por ejemplo matriculas o codigos),
         // mostrar la tabla actualizada, buscar 1 clave existente, buscar 1 inexistente
         // y eliminar 1 registro verificando el resultado en consola.
+        System.out.println("\n--- Pruebas TODO 5 ---");
+        directorio.insertar("PED-01", "Uniformes Clinica Norte");
+        directorio.insertar("PED-02", "Batas Laboratorio Sur");
+        directorio.insertar("PED-03", "Overoles Taller Central");
+
+        directorio.mostrarTabla();
+
+        System.out.println("Buscar PED-02 (existente): " + directorio.buscar("PED-02"));
+        System.out.println("Buscar PED-99 (inexistente): " + directorio.buscar("PED-99"));
+        System.out.println("Eliminar PED-01: " + directorio.eliminar("PED-01"));
+
+        directorio.mostrarTabla();
     }
 }
